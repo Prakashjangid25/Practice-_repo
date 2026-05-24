@@ -1,0 +1,113 @@
+.container {
+padding: 5px 0;
+border: 2px solid green;
+display: grid;
+gap: 5px;
+
+
+/* grid-template-columns: 1fr 1fr 1fr ; */
+/* grid-template-columns: auto auto auto ; */
+grid-template-columns: repeat(3 , 1fr)  ;
+grid-template-rows: auto auto auto auto ;
+/* grid-template-rows: 1fr 2fr  ; 
+grid-auto-rows: 150px; */
+/* grid-template-columns: repeat(3 , 70px)  ;
+justify-content: space-between; */
+
+/* Align content vertically */
+ 
+/* height: 80vh;
+grid-template-rows: 50px 50px 50px 50px;
+align-content: center; */
+
+/* Align content vertically End*/
+
+
+/* Align items  */
+
+/* height: 80vh;
+grid-template-rows: 1fr 1fr 1fr 1fr;
+align-items: center; */
+
+/* Align items End  */
+
+/* Grid template area  */
+
+
+grid-template-areas: "a a a "
+                     "b b b "
+                     "c c c "
+                     "d d d " 
+                     "e e e"
+                     "f f f" ;
+
+/* Grid template area End  */
+
+
+}
+
+.box{
+
+
+padding: 15px;
+border: 1px solid black;
+text-align: center;
+
+
+
+
+}
+
+/* Child Grid Properties  */
+
+#box1{
+
+
+/* justify-self: end; */
+/* align-self: center;  Agar height hoti to  */ 
+
+/* Grid Column & Grid Row */
+
+/* grid-column-start: 1;
+grid-column-end: 3; */
+/* grid-column: 1 / 3 ;  */
+grid-column: 1 / span 2;
+
+/* grid-row-start: 1;
+grid-row-end: 4; */
+grid-row: 1 / 4;
+/* grid-row: 1 / span 3; */
+
+
+
+/* Grid Column & Grid Row End*/
+
+
+
+
+/* Grid Area = grid row + grid column */
+
+grid-area: 1/ 1 / 4 / 3; 
+/* g-r-start / g-c-start / g-r-end / g-c-end */
+
+
+}
+
+
+/* Grid area se kisi bhi box ko kahi bhi le ja skte he  */
+/* agr box 10 ko second pe lana he to  */
+/* agr pehle se waha content he (box1) to box10 usko overwrite kr dega  */
+/* agar us box ka grid area define nhi kiya hua he to yeh usko overwrite nhi krega  */
+
+#box10{
+
+    
+    grid-area: 1/3/2/4;
+}
+
+
+#box11{
+
+
+    grid-area: f;
+}
